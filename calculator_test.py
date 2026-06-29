@@ -1,4 +1,4 @@
-import pytest
+import pytest # type: ignore
 from calculator import add, subtract, multiply, divide
 
 
